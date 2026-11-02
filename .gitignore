@@ -1,2 +1,5 @@
 .DS_Store
 portfolio-card.md
+.obsidian/workspace.json
+build/
+__pycache__/

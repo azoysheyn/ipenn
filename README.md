@@ -1,43 +1,57 @@
 # iPenn
 
 A constructed language grown from its ancestor by regular sound change, written in its own
-syllabary. The name itself is a word of the language: *penn*, "words", from ancient *qejumən*.
+syllabary. The name is a phrase of the language: *nassa i penn*, "our speech" — *penn*,
+"words", from ancient *qejumən*.
+
+Этот репозиторий одновременно является волтом Obsidian: открой его корень как волт.
+Рабочее имя языка — *seasian* («something seasian» в гуглотаблице).
 
 ![iPenn](images/cover.png)
+
+## Structure
+
+| Folder | What's inside |
+| --- | --- |
+| `Language/Lexicon/` | One note per word, named after its modern form. Each keeps the whole derivation: ancient form → stress shift → vowel loss → consonant shift → modern, plus pronunciation and plural |
+| `Language/Affixes/` | *ək-*, *n-*, *-la*, *-ta* |
+| `Language/Grammar/` | Word order (OSV), irregular plurals, pronouns, word formation |
+| `Language/Phonology/` | Ancient and modern sounds, the sound laws in order |
+| `Script/` | The syllabary |
+| `Corpus/` | Example sentences with glosses |
+| `Meta/` | Note templates and Obsidian Bases tables |
+| `images/` | Frames from Figma |
+| `tools/` | Checks and build |
+| `build/` | Written by the build script, not stored in git |
+
+Start with [Sound changes](Language/Phonology/Sound%20changes.md) and [Examples](Corpus/Examples.md).
 
 ## Language
 
 - **Historical phonology.** Every word is traced from the ancient form through stress shift,
-  vowel loss and consonant shift to the modern one — about 20 sound laws
-  (e.g. *q → kʷ → p*, *kj → θθ*, *f → h*).
-- **Grammar.** OSV word order, inherited plural patterns (*naru → narru*,
-  *nutu* "house" → *nusanin* "houses"), predicate marker *a(t)-*, locative *n-*.
-- **Lexicon.** About 50 modern forms, some 25 with meanings.
-
-![Proto and modern consonants and vowels](images/phonology.png)
-
-![Some diachronic sound changes](images/sound-changes.png)
-
-![Derivations, proto → modern](images/derivations.png)
-
-![Irregular plurals: qeku → peku, qejumən → penn](images/irregular-plurals.png)
-
-## Writing system
-
-A syllabary of about 70 signs: 10 consonants and bare vowels, each with 6 vowels.
-The signs began as hand-drawn scribbles and were gradually regularised into letters.
+  vowel loss and consonant shift — about 20 sound laws (*q → kʷ → p*, *kj → c → θ*, *f → h*).
+- **Grammar.** OSV word order; plurals by doubling a consonant (*naru → narru*) or by an old
+  suffix (*nutu* "house" → *nusanin* "houses"); predicate marker *ək-*; direction *n-*.
+- **Lexicon.** 43 words, about half with a meaning so far.
 
 ![Syllabary](images/syllabary.png)
 
-![From scribbles to letters](images/scribbles-to-letters.png)
+## Working in the vault
 
-## Examples
+- **Add a word**: a note in `Language/Lexicon/` named after the modern form, then
+  *Insert template* (Cmd+P) → `Lexeme`.
+- **See the whole lexicon**: `Meta/Bases/Lexicon.base` — the derivation of every word
+  side by side, words with no meaning, words to check.
+- **Before committing**:
 
-![pukula i mutu → pukva inutu, "small house"](images/example-small-house.png)
+  ```bash
+  python3 tools/check.py && python3 tools/build.py
+  ```
 
-![farula i mutu → hawwa inutu, "big house"](images/example-big-house.png)
+## Sources
 
-More sentences and a graffiti mockup are in [`images/`](images/).
+Collected on 2 November 2026 from the Google Sheet *something seasian* (sheet *Лист1*) and
+the Figma frames already in `images/`.
 
 ---
 
