@@ -3,3 +3,11 @@ portfolio-card.md
 .obsidian/workspace.json
 build/
 __pycache__/
+
+# Not language content: tooling and Obsidian settings stay local
+tools/
+tests/
+docs/
+.obsidian/
+Meta/
+CLAUDE.md

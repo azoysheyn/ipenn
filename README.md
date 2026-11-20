@@ -19,10 +19,7 @@ syllabary. The name is a phrase of the language: *nassa i penn*, "our speech" �
 | `Language/Phonology/` | Ancient and modern sounds, the sound laws in order |
 | `Script/` | The syllabary |
 | `Corpus/` | Example sentences with glosses |
-| `Meta/` | Note templates and Obsidian Bases tables |
 | `images/` | Frames from Figma |
-| `tools/` | Checks and build |
-| `build/` | Written by the build script, not stored in git |
 
 Start with [Sound changes](Language/Phonology/Sound%20changes.md) and [Examples](Corpus/Examples.md).
 
@@ -35,18 +32,6 @@ Start with [Sound changes](Language/Phonology/Sound%20changes.md) and [Examples]
 - **Lexicon.** 43 words, about half with a meaning so far.
 
 ![Syllabary](images/syllabary.png)
-
-## Working in the vault
-
-- **Add a word**: a note in `Language/Lexicon/` named after the modern form, then
-  *Insert template* (Cmd+P) → `Lexeme`.
-- **See the whole lexicon**: `Meta/Bases/Lexicon.base` — the derivation of every word
-  side by side, words with no meaning, words to check.
-- **Before committing**:
-
-  ```bash
-  python3 tools/check.py && python3 tools/build.py
-  ```
 
 ## Sources
 
