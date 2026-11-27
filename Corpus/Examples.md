@@ -27,6 +27,13 @@ The name of the language: [[nassa]] *our* + [[i]] + [[penn]] *words*.
 |---|---|---|---|
 | this to-house | I | go | now |
 
+Leipzig gloss (`ALL` = allative, `1SG` = first person singular):
+
+```
+pu    n-nutu     nasa   tasate   itari
+this  ALL-house  1SG    go       now
+```
+
 [[pu]], [[n-]] + [[nutu]], [[nasa]], [[tasate]], [[itari]].
 
 ![I am going to the house now, explained](../images/example-sentence-2.png)
